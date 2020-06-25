@@ -1,1 +1,1 @@
-Welcome to the demo.service wiki!
+Demo Services repository contains a list of demonstration applications. The demo applications have as a common factor the use of technologies for create Services (GraphQL, REST, SOAP, etc). Note that most of the published code is for academic purposes.
